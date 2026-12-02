@@ -1,0 +1,33 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Espacio 1 - Escenario 3D</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+    <!-- Cielo negro y plano negro -->
+    <a-sky color="#000000"></a-sky>
+    <a-plane position="0 0 -4" rotation="-90 0 0" width="20" height="20" color="#000000"></a-plane>
+
+    <!-- Modelado propio: figura de Blender -->
+    <a-entity gltf-model="url(1er escenario.glb)" position="0 0.5 -4" rotation="0 0 0" scale="0.5 0.5 0.5"></a-entity>
+
+    <!-- Esferas azules y amarillas alrededor de la figura -->
+    <a-sphere position="-2.5 0 -4" radius="0.20" color="#168BFF"></a-sphere>
+    <a-sphere position="2.5 0.2 -4" radius="0.32" color="#FFD700"></a-sphere>
+    <a-sphere position="-1.5 2.5 -4" radius="0.16" color="#FFD700"></a-sphere>
+    <a-sphere position="1.5 2.5 -4" radius="0.18" color="#168BFF"></a-sphere>
+    <a-sphere position="-3.5 1.5 -5" radius="0.25" color="#FFD700"></a-sphere>
+    <a-sphere position="3.5 1.5 -5" radius="0.25" color="#168BFF"></a-sphere>
+
+    <!-- Cubos azules y amarillos alrededor de la figura -->
+    <a-box position="1 1.8 -4" width="0.30" height="0.30" depth="0.30" color="#168BFF"></a-box>
+    <a-box position="-1 1.8 -4" width="0.30" height="0.30" depth="0.30" color="#FFD700"></a-box>
+    <a-box position="-4.5 0.5 -5" width="0.25" height="0.25" depth="0.25" color="#168BFF"></a-box>
+    <a-box position="4.5 0.5 -5" width="0.35" height="0.35" depth="0.35" color="#FFD700"></a-box>
+    <a-box position="-2.5 2.8 -5" width="0.25" height="0.25" depth="0.25" color="#FFD700"></a-box>
+    <a-box position="2.5 2.8 -5" width="0.25" height="0.25" depth="0.25" color="#168BFF"></a-box>
+  </a-scene>
+</body>
+</html>
